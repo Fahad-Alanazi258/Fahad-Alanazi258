@@ -17,7 +17,7 @@ Building web apps with **Node.js**, **Python**, and **AI APIs**
 <div align="center">
 
 I'm a Computer Science graduate passionate about **web development** and **AI-powered applications**.  
-Currently working on **Smart Chapter** — my graduation project for AI-based academic content analysis.  
+I completed **Smart Chapter** — my graduation project for AI-based academic content analysis.  
 Open to **entry-level opportunities** in software development and cloud infrastructure.
 
 </div>
@@ -52,10 +52,10 @@ Open to **entry-level opportunities** in software development and cloud infrastr
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=Fahad-Alanazi258&show_icons=true&theme=react&rank_icon=github&border_radius=10" />
-<img height="190" src="https://github-readme-streak-stats.demolab.com/?user=Fahad-Alanazi258&theme=react&border_radius=10" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Fahad-Alanazi258&show_icons=true&theme=dark&hide_border=true" />
+<img height="180" src="https://streak-stats.demolab.com?user=Fahad-Alanazi258&theme=dark&hide_border=true" />
 <br/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahad-Alanazi258&hide=html&layout=compact&theme=react&border_radius=10&langs_count=8" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahad-Alanazi258&layout=compact&theme=dark&hide_border=true&langs_count=6" />
 
 </div>
 
