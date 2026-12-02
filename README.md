@@ -79,7 +79,7 @@ A web platform developed to manage a summer sports tournament.
 
 `Node.js` `Express` `SQLite` `JWT` `Google OAuth` `HTTPS`
 
-[📂 Repository](https://github.com/Fahad-Alanazi258/Future-Youth-Championship) · [🌐 Live Website](https://fyasummer.xyz)
+[📂 Repository](https://github.com/Fahad-Alanazi258/Future-Youth-Championship)
 
 </td>
 </tr>
